@@ -1,0 +1,54 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    padding-bottom: 70px; /* место под приклеенный подвал */
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+}
+
+header, footer {
+    background-color: #1f3a5f;
+    color: #ffffff;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 20px;
+}
+
+header img { width: 64px; height: 64px; }
+header h1 { margin: 0; font-size: 1.2rem; }
+
+main {
+    background-color: #eeeeee;
+    color: #000000;
+    padding: 20px;
+    display: flow-root;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    padding: 14px 20px;
+    text-align: center;
+}
+
+table { border-collapse: collapse; }
+th, td { border: 1px solid #000000; padding: 4px 12px; }
+
+.block {
+    float: left;
+    margin: 0 8px 8px 0;
+    padding: 6px;
+    border: 2px solid red;
+}
+
+.stats { clear: both; }
